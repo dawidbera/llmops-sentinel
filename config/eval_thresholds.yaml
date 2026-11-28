@@ -1,0 +1,20 @@
+# Evaluation quality gates configuration for CI/CD pipeline
+thresholds:
+  faithfulness:
+    # Minimum ratio of answer claims supported by retrieved context
+    min_score: 0.85
+    # Strict metrics fail the CI exit code (exit 1) when below min_score
+    strict: true
+  answer_relevance:
+    # Minimum semantic/lexical alignment with the user query
+    min_score: 0.80
+    strict: true
+  context_precision:
+    # Advisory rank-weighted relevance metric (non-strict warns without failing build)
+    min_score: 0.75
+    strict: false
+  budgets:
+    # Latency and USD cost limits enforced across the evaluation run
+    max_avg_latency_ms: 2500
+    max_p95_latency_ms: 3000
+    max_avg_cost_per_query_usd: 0.015
