@@ -1,4 +1,4 @@
-.PHONY: venv install lint typecheck test eval docker-build clean
+.PHONY: venv install lint format typecheck test eval demo docker-build clean
 
 VENV := .venv
 PYTHON := $(VENV)/bin/python
@@ -29,6 +29,9 @@ test:
 
 eval:
 	$(PYTHON) -m llmops.eval --dataset benchmarks/golden_dataset.jsonl --thresholds config/eval_thresholds.yaml --output-json output/eval_report.json --output-md output/eval_summary.md
+
+demo:
+	vhs docs/vhs/demo.tape
 
 docker-build:
 	docker build -t llmops-pipeline:latest .

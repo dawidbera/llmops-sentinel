@@ -2,6 +2,13 @@
 
 Production-oriented **LLMOps, Evaluation, and Observability Pipeline** treating LLM application quality, latency/cost budgets, and input safety with CI/CD discipline.
 
+## Demo
+
+![LLMOps Sentinel Demo](docs/assets/demo.gif)
+
+> [!NOTE]
+> Regenerate the terminal demo with `make demo` (requires [VHS](https://github.com/charmbracelet/vhs)).
+
 ## Architecture
 
 ### Offline CI/CD Quality Gate
