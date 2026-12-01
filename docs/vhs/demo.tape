@@ -1,5 +1,4 @@
 # Reproducible VHS demo tape for llmops-sentinel
-# Run from project-name/: vhs docs/vhs/demo.tape
 
 Output docs/assets/demo.gif
 
