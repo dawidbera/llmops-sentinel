@@ -6,9 +6,6 @@ Production-oriented **LLMOps, Evaluation, and Observability Pipeline** treating 
 
 ![LLMOps Sentinel Demo](docs/assets/demo.gif)
 
-> [!NOTE]
-> Regenerate the terminal demo with `make demo` (requires [VHS](https://github.com/charmbracelet/vhs)).
-
 ## Architecture
 
 ### Offline CI/CD Quality Gate
